@@ -12,8 +12,6 @@ Repository: `GSEVS-GalacticShrine-Http`
 
 HTTP utilities including the GSEVS server availability checker.
 
-**Status:** Pending GSEVS transfer. Source has not been published.
-
 **Project credit:** ⋞Galactic-Shrine⋟.
 
 ## Documentation
